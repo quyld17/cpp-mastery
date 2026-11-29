@@ -1,6 +1,6 @@
-# C++ Mastery — từ Java dev đến LeetCode bằng C++ → Quant Dev / GPU Dev
+# C++ Mastery — học LeetCode bằng C++ → Quant Dev / GPU Dev
 
-> Dành cho người đã giải 1000+ bài LeetCode bằng Java: **không học lại thuật toán**, mà học **cách C++ nghĩ**:
+> Học **cách C++ nghĩ**:
 > value semantics, memory, STL, zero-cost abstraction, rồi tới performance và concurrency — những thứ
 > các công ty quant trading và GPU thật sự phỏng vấn.
 
