@@ -26,6 +26,7 @@ using namespace std;
 struct Point {
     int x = 0, y = 0;
     // TODO: thêm operator<=>
+    auto operator<=>(const Point&) const = default;
 };
 // TODO: operator<< (free function)
 // ostream& operator<<(ostream& os, const Point& p) { ... }
@@ -119,13 +120,13 @@ int main() {
     // Point
     vector<Point> pts{{3, 1}, {1, 2}, {1, 1}};
     // TODO: bỏ comment khi đã có operator<=> và operator<<
-    // sort(pts.begin(), pts.end());
-    // CHECK((pts[0] == Point{1, 1}));
-    // CHECK((pts[2] == Point{3, 1}));
-    // ostringstream os; os << pts[1];
-    // CHECK_EQ(os.str(), string("(1, 2)"));
-    // set<Point> ps(pts.begin(), pts.end());
-    // CHECK_EQ(ps.size(), size_t(3));
+    sort(pts.begin(), pts.end());
+    CHECK((pts[0] == Point{1, 1}));
+    CHECK((pts[2] == Point{3, 1}));
+    ostringstream os; os << pts[1];
+    CHECK_EQ(os.str(), string("(1, 2)"));
+    set<Point> ps(pts.begin(), pts.end());
+    CHECK_EQ(ps.size(), size_t(3));
 
     // Fraction
     CHECK_EQ(Fraction(2, -4).to_string(), string("-1/2"));
